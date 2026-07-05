@@ -1,0 +1,1 @@
+javascript:(()%3D%3E%7Bdocument.body.style.filter%3D%22invert(100%25)%22%3B%7D)()
