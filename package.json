@@ -1,0 +1,28 @@
+{
+  "name": "bookmarklets",
+  "private": true,
+  "files": [
+    "dist/"
+  ],
+  "type": "module",
+  "scripts": {
+    "clean": "rimraf dist",
+    "typecheck": "tsgo --noEmit",
+    "pretest": "pnpm typecheck && pnpm lint",
+    "lint": "oxlint .",
+    "lint:fix": "oxlint --fix",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "build": "node ./scripts/build.ts"
+  },
+  "devDependencies": {
+    "@types/node": "26.0.1",
+    "ajv": "8.20.0",
+    "esbuild": "0.28.1",
+    "oxfmt": "0.56.0",
+    "oxlint": "1.71.0",
+    "rimraf": "6.1.3",
+    "typescript": "7.0.1-rc",
+    "vitest": "4.1.9"
+  }
+}
